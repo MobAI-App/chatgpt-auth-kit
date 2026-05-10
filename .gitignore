@@ -1,0 +1,30 @@
+# Swift / Xcode
+.build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+*.lock
+pubspec.lock
+
+# React Native / Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Local-only demo app (sample iOS host that consumes the package)
+Demo/
